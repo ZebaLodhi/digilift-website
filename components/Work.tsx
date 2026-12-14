@@ -15,32 +15,20 @@ export default function Work() {
       <div className="wrap">
         <div className="head">
           <div>
-            <div className="eyebrow">Partner success story</div>
+            <div className="eyebrow">Client success story</div>
             <h2 className="h2">
-              Two projects, <i>one partner.</i>
+              Two projects, <i>one client.</i>
             </h2>
+            <p className="lede">
+              The South Asian Business Council of Virginia is a 501(c)(3) nonprofit
+              uniting South Asian entrepreneurs, professionals and community leaders
+              across the state. We built their member platform and ran the campaign
+              behind their 2026 summit.
+            </p>
           </div>
           <Link className="link" href="/bookings">
             Start a project <Arrow />
           </Link>
-        </div>
-
-        <div className="partner">
-          <Image
-            src="/work/sabcva-seal.png"
-            alt="South Asian Business Council of Virginia"
-            width={320}
-            height={319}
-            className="partner-logo"
-          />
-          <div>
-            <div className="partner-k">Partner</div>
-            <h3>South Asian Business Council of Virginia</h3>
-            <p>
-              A 501(c)(3) nonprofit uniting and empowering South Asian entrepreneurs,
-              professionals and community leaders across Virginia.
-            </p>
-          </div>
         </div>
 
         {/* Project 1 — AI-powered portal */}
