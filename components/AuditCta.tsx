@@ -9,7 +9,7 @@ function Arrow() {
   );
 }
 
-/** Free growth audit call to action, on the brand plate with the logo's orbit swoosh. */
+/** Growth audit call to action, on the brand plate with the logo's orbit swoosh. */
 export default function AuditCta() {
   return (
     <section className="sec" id="audit">
@@ -38,7 +38,7 @@ export default function AuditCta() {
           <div className="audit-copy">
             <div className="eyebrow on-dark">Not sure where to start?</div>
             <h2>
-              Start with a free <i>growth audit.</i>
+              Start with a <i>growth audit.</i>
             </h2>
             <p>
               Tell us where things break down and we will tell you which part of the
@@ -46,7 +46,7 @@ export default function AuditCta() {
             </p>
             <div className="audit-actions">
               <Link className="btn btn-white" href="/bookings">
-                Book a free growth audit <Arrow />
+                Book a growth audit <Arrow />
               </Link>
               <Link className="btn btn-ghost-dark" href="/packages">
                 See our services

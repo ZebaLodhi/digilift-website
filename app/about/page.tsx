@@ -132,12 +132,12 @@ export default function AboutPage() {
             <div>
               <h3>Already have part of the pipeline in place?</h3>
               <p>
-                Start with a free growth audit. We find the step where results are leaking
+                Start with a growth audit. We find the step where results are leaking
                 and begin there.
               </p>
             </div>
             <Link className="btn btn-ink" href="/bookings">
-              Book a free growth audit <Arrow />
+              Book a growth audit <Arrow />
             </Link>
           </div>
         </div>

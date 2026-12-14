@@ -186,12 +186,12 @@ export default function PackagesPage() {
             <div>
               <h3>Not sure which one fits?</h3>
               <p>
-                Start with the free growth audit. It costs nothing and shows exactly what
-                you need before you spend anything on a build.
+                Start with the audit. It is the quickest way to find out what you
+                actually need, so you scope a build around evidence rather than a guess.
               </p>
             </div>
             <Link className="btn btn-ink" href="/bookings">
-              Book a free call <Arrow />
+              Book a call <Arrow />
             </Link>
           </div>
         </div>

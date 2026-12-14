@@ -32,7 +32,7 @@ export default function Footer() {
 
             <div className="actions">
               <Link className="btn btn-white" href="/bookings">
-                Book a free growth audit <Arrow />
+                Book a growth audit <Arrow />
               </Link>
               <Link className="btn btn-ghost-dark" href="/packages">
                 See what we do

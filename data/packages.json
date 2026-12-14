@@ -2,7 +2,7 @@
   "packages": [
     {
       "id": "audit",
-      "name": "Free Growth Audit",
+      "name": "Growth & AI Audit",
       "kicker": "Start here",
       "tagline": "Find Out Exactly Where Your Growth Is Leaking",
       "turnaround": "5–7 business days",
@@ -29,8 +29,8 @@
       ],
       "addons": [],
       "isPopular": false,
-      "cta": "Book a free growth audit",
-      "guarantee": "No cost, no obligation and no hard sell."
+      "cta": "Book a growth audit",
+      "guarantee": "A costed roadmap you keep, whether or not you build it with us."
     },
     {
       "id": "funnel",

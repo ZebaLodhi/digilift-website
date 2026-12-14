@@ -48,7 +48,7 @@ export default function Hero() {
 
             <div className="cta-row">
               <Link className="btn btn-ink" href="/bookings">
-                Book a free growth audit <Arrow />
+                Book a growth audit <Arrow />
               </Link>
               <Link className="btn btn-ghost" href="/#work">
                 See our work

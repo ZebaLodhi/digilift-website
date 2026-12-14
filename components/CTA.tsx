@@ -32,7 +32,7 @@ export default function CTA() {
 
           <div className="actions">
             <Link className="btn btn-ink" href="/bookings">
-              Book a free growth audit <Arrow />
+              Book a growth audit <Arrow />
             </Link>
             <Link className="btn btn-ghost" href="/packages">
               See our services
