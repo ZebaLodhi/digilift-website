@@ -34,7 +34,7 @@ export default function Footer() {
               <Link className="btn btn-white" href="/bookings">
                 Book a growth audit <Arrow />
               </Link>
-              <Link className="btn btn-ghost-dark" href="/packages">
+              <Link className="btn btn-ghost-dark" href="/#pipeline">
                 See what we do
               </Link>
             </div>
@@ -61,12 +61,12 @@ export default function Footer() {
           <div>
             <h5>Services</h5>
             <ul>
-              <li><Link href="/packages">App Development</Link></li>
-              <li><Link href="/packages">Digital Marketing</Link></li>
-              <li><Link href="/packages">Lead Generation</Link></li>
-              <li><Link href="/packages">Customer Acquisition</Link></li>
-              <li><Link href="/packages">Growth Strategy</Link></li>
-              <li><Link href="/packages">AI-Powered Solutions</Link></li>
+              <li><Link href="/#pipeline">App Development</Link></li>
+              <li><Link href="/#pipeline">Digital Marketing</Link></li>
+              <li><Link href="/#pipeline">Lead Generation</Link></li>
+              <li><Link href="/#pipeline">Customer Acquisition</Link></li>
+              <li><Link href="/#pipeline">Growth Strategy</Link></li>
+              <li><Link href="/#pipeline">AI-Powered Solutions</Link></li>
             </ul>
           </div>
 

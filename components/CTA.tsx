@@ -34,7 +34,7 @@ export default function CTA() {
             <Link className="btn btn-ink" href="/bookings">
               Book a growth audit <Arrow />
             </Link>
-            <Link className="btn btn-ghost" href="/packages">
+            <Link className="btn btn-ghost" href="/#pipeline">
               See our services
             </Link>
           </div>

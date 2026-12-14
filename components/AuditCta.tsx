@@ -48,7 +48,7 @@ export default function AuditCta() {
               <Link className="btn btn-white" href="/bookings">
                 Book a growth audit <Arrow />
               </Link>
-              <Link className="btn btn-ghost-dark" href="/packages">
+              <Link className="btn btn-ghost-dark" href="/#pipeline">
                 See our services
               </Link>
             </div>
