@@ -127,7 +127,7 @@ export default function BookingForm() {
         </p>
         <div className="cta-row" style={{ marginTop: 28 }}>
           <a className="btn btn-ink" href="/packages">
-            See services and pricing
+            See our services
           </a>
           <button type="button" className="btn btn-ghost" onClick={() => setSubmitStatus('idle')}>
             Submit another request

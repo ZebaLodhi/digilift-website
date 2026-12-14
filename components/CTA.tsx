@@ -35,7 +35,7 @@ export default function CTA() {
               Book a free growth audit <Arrow />
             </Link>
             <Link className="btn btn-ghost" href="/packages">
-              See services and pricing
+              See our services
             </Link>
           </div>
 

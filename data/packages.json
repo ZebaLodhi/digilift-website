@@ -5,8 +5,6 @@
       "name": "Free Growth Audit",
       "kicker": "Start here",
       "tagline": "Find Out Exactly Where Your Growth Is Leaking",
-      "price": "Free",
-      "priceNote": "no obligation",
       "turnaround": "5–7 business days",
       "description": "A senior-level review of your technology, marketing and follow-up systems. You leave with a prioritized action plan showing where AI and automation will pay back fastest — not a generic report.",
       "features": [
@@ -31,7 +29,6 @@
       ],
       "addons": [],
       "isPopular": false,
-      "priceId": "",
       "cta": "Book a free growth audit",
       "guarantee": "No cost, no obligation and no hard sell."
     },
@@ -40,8 +37,6 @@
       "name": "Lead & Booking Engine",
       "kicker": "Complete system",
       "tagline": "A Complete System From First Click to Confirmed Meeting",
-      "price": "$4,500",
-      "priceNote": "one-time",
       "turnaround": "2–3 weeks",
       "description": "We build your entire lead-to-booking system — campaigns, qualification, automation, routing and follow-up — so inquiries turn into booked meetings without anyone chasing them manually.",
       "features": [
@@ -70,7 +65,6 @@
         "Extended post-launch support"
       ],
       "isPopular": true,
-      "priceId": "",
       "cta": "Book a Call",
       "guarantee": "We build until it works. Includes revisions through the first 30 days."
     },
@@ -79,8 +73,6 @@
       "name": "AI Automation Build",
       "kicker": "Scale operations",
       "tagline": "Put AI to Work on the Tasks That Slow Your Team Down",
-      "price": "$8,700",
-      "priceNote": "one-time",
       "turnaround": "4–6 weeks",
       "description": "A multi-workflow automation program built around how your organization actually operates. We map the manual work, automate what should be automated, and connect it to the tools you already use.",
       "features": [
@@ -109,7 +101,6 @@
         "Ongoing monitoring retainer"
       ],
       "isPopular": false,
-      "priceId": "",
       "cta": "Book a Call",
       "guarantee": "Scoped and fixed-price before we start. No surprise change orders."
     },
@@ -118,8 +109,6 @@
       "name": "Custom Software & Portals",
       "kicker": "Built for you",
       "tagline": "Websites, Member Platforms and Internal Tools, Built to Scale",
-      "price": "From $15,000",
-      "priceNote": "scoped per project",
       "turnaround": "8–16 weeks",
       "description": "Custom builds designed around how your organization works — the alumni portal and member platform we built for the South Asian Business Council of Virginia is a recent example. Every project is scoped and fixed-price before we begin.",
       "features": [
@@ -148,7 +137,6 @@
         "Additional integrations"
       ],
       "isPopular": false,
-      "priceId": "",
       "cta": "Scope a Project",
       "guarantee": "Fixed price agreed before a line of code is written."
     },
@@ -157,8 +145,6 @@
       "name": "Growth Partner",
       "kicker": "Ongoing",
       "tagline": "Senior Technology and Marketing Expertise Without a Full-Time Hire",
-      "price": "$1,950",
-      "priceNote": "per month",
       "turnaround": "Ongoing · month to month",
       "description": "Ongoing strategy, execution and optimization from a dedicated partner. We run your systems, improve performance month over month, and report on the numbers that matter.",
       "features": [
@@ -186,7 +172,6 @@
         "Team training sessions"
       ],
       "isPopular": false,
-      "priceId": "",
       "cta": "Book a Call",
       "guarantee": "Cancel anytime. No long-term contracts required."
     }

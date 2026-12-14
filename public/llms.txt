@@ -20,6 +20,6 @@ AI-powered solutions (AI assistants, workflow automation, data processing) run u
 ## Getting started
 
 - Free growth audit: https://www.digilift.ai/bookings
-- Services and pricing: https://www.digilift.ai/packages
+- Services: https://www.digilift.ai/packages
 - About: https://www.digilift.ai/about
 - Contact: team@digilift.ai · (571) 571-3949

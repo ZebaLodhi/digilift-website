@@ -388,9 +388,8 @@ body.menu-open{overflow:hidden}
 .price .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);font-weight:500}
 .price.featured .k{color:rgba(255,255,255,.55)}
 .price h3{font-size:22px;letter-spacing:-.03em;margin-top:14px}
-.price .amt{margin-top:22px;font-size:38px;font-weight:500;letter-spacing:-.04em;line-height:1}
-.price .amt small{font-size:15px;letter-spacing:-.01em;color:var(--gray);font-weight:400;margin-left:6px}
-.price.featured .amt small{color:rgba(255,255,255,.55)}
+.price .tagline{margin-top:16px;font-size:17px;font-weight:500;letter-spacing:-.025em;line-height:1.25;color:var(--ink)}
+.price.featured .tagline{color:#fff}
 .price .when{font-size:13.5px;color:var(--gray);margin-top:8px}
 .price.featured .when{color:rgba(255,255,255,.55)}
 .price p{color:var(--gray);font-size:15px;margin-top:18px}

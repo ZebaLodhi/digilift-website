@@ -7,9 +7,9 @@ import type { PackageData, PackagesJson } from '@/types/package';
 const pkgData = rawData as PackagesJson;
 
 export const metadata: Metadata = {
-  title: 'Services & Pricing',
+  title: 'Services',
   description:
-    'Technology, AI and marketing under one roof. From a free growth audit to lead and booking engines, AI automation builds, custom software and an ongoing growth partnership. Clear scope, fixed prices.',
+    'Technology, AI and marketing under one roof \u2014 a growth and AI audit, lead and booking engines, AI automation builds, custom software and an ongoing growth partnership. Every engagement scoped and agreed before we start.',
   alternates: {
     canonical: '/packages',
   },
@@ -23,10 +23,8 @@ function Arrow() {
   );
 }
 
-function PriceCard({ pkg }: { pkg: PackageData }) {
+function ServiceCard({ pkg }: { pkg: PackageData }) {
   const featured = pkg.isPopular === true;
-  const from = /^from\s+/i.test(pkg.price);
-  const amount = from ? pkg.price.replace(/^from\s+/i, '') : pkg.price;
 
   return (
     <div className={featured ? 'price featured' : 'price'} id={pkg.id}>
@@ -35,11 +33,7 @@ function PriceCard({ pkg }: { pkg: PackageData }) {
       <div className="k">{pkg.kicker}</div>
       <h3>{pkg.name}</h3>
 
-      <div className="amt">
-        {from && <small style={{ marginLeft: 0, marginRight: 6 }}>from</small>}
-        {amount}
-        <small>{pkg.priceNote}</small>
-      </div>
+      <p className="tagline">{pkg.tagline}</p>
 
       <div className="when">{pkg.turnaround}</div>
       <p>{pkg.description}</p>
@@ -67,34 +61,17 @@ export default function PackagesPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    itemListElement: pkgData.packages.map((pkg, index) => {
-      const amount = pkg.price.replace(/[^0-9.]/g, '') || '0';
-      const isFrom = /^from/i.test(pkg.price.trim());
-      return {
-        '@type': 'ListItem',
-        position: index + 1,
-        item: {
-          '@type': 'Product',
-          name: pkg.name,
-          description: pkg.description,
-          offers: isFrom
-            ? {
-                '@type': 'AggregateOffer',
-                lowPrice: amount,
-                priceCurrency: 'USD',
-                availability: 'https://schema.org/InStock',
-                url: `https://www.digilift.ai/packages#${pkg.id}`,
-              }
-            : {
-                '@type': 'Offer',
-                price: amount,
-                priceCurrency: 'USD',
-                availability: 'https://schema.org/InStock',
-                url: `https://www.digilift.ai/packages#${pkg.id}`,
-              },
-        },
-      };
-    }),
+    itemListElement: pkgData.packages.map((pkg, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      item: {
+        '@type': 'Service',
+        name: pkg.name,
+        description: pkg.description,
+        provider: { '@type': 'Organization', name: 'DigiLift AI' },
+        url: `https://www.digilift.ai/packages#${pkg.id}`,
+      },
+    })),
   };
 
   const primary = pkgData.packages.filter((p) =>
@@ -111,15 +88,16 @@ export default function PackagesPage() {
 
       <section className="page-hero">
         <div className="wrap">
-          <div className="eyebrow">Services &amp; pricing</div>
+          <div className="eyebrow">Services</div>
           <h1>
             Technology, AI and marketing
             <br />
             under <i>one roof.</i>
           </h1>
           <p className="lede">
-            Every engagement is scoped around a measurable result and priced before we
-            start. No retainers you cannot leave, no change orders you did not agree to.
+            Every engagement is scoped around a measurable result, and the cost is
+            agreed with you before any work starts. No retainers you cannot leave, no
+            change orders you did not agree to.
           </p>
           <div className="pill-row">
             <span className="tag">Fixed prices agreed up front</span>
@@ -134,7 +112,7 @@ export default function PackagesPage() {
         <div className="wrap">
           <div className="prices">
             {primary.map((pkg) => (
-              <PriceCard key={pkg.id} pkg={pkg} />
+              <ServiceCard key={pkg.id} pkg={pkg} />
             ))}
           </div>
 
@@ -149,7 +127,7 @@ export default function PackagesPage() {
 
           <div className="prices two" style={{ marginTop: 40 }}>
             {secondary.map((pkg) => (
-              <PriceCard key={pkg.id} pkg={pkg} />
+              <ServiceCard key={pkg.id} pkg={pkg} />
             ))}
           </div>
         </div>
