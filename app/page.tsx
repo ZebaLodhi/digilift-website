@@ -127,7 +127,7 @@ export default function Home() {
               <p className="lede">Not covered here? Book a call and ask us anything.</p>
               <div style={{ marginTop: 28 }}>
                 <Link className="btn btn-ghost" href="/bookings">
-                  Book a free growth audit
+                  Book a growth audit
                 </Link>
               </div>
             </div>

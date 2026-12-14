@@ -29,7 +29,7 @@ export default function Pipeline() {
             </p>
           </div>
           <Link className="link" href="/bookings">
-            Book a free growth audit <Arrow />
+            Book a growth audit <Arrow />
           </Link>
         </div>
 

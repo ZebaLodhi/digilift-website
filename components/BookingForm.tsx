@@ -127,7 +127,7 @@ export default function BookingForm() {
         </p>
         <div className="cta-row" style={{ marginTop: 28 }}>
           <a className="btn btn-ink" href="/packages">
-            See services and pricing
+            See our services
           </a>
           <button type="button" className="btn btn-ghost" onClick={() => setSubmitStatus('idle')}>
             Submit another request
@@ -368,7 +368,7 @@ export default function BookingForm() {
 
       <div>
         <button type="submit" disabled={isSubmitting} className="btn btn-ink">
-          {isSubmitting ? 'Submitting…' : 'Book a free growth audit'}
+          {isSubmitting ? 'Submitting…' : 'Book a growth audit'}
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M7 17L17 7M8 7h9v9" />
           </svg>

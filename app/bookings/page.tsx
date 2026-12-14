@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import BookingForm from '@/components/BookingForm';
 
 export const metadata: Metadata = {
-  title: 'Book a Free Growth Audit',
+  title: 'Book a Growth Audit',
   description:
     'Tell us about your business, the systems you run on and where growth is stalling. The audit shows where technology, AI and marketing will pay back fastest.',
   alternates: {
@@ -57,7 +57,7 @@ export default function BookingsPage() {
                   </li>
                   <li>
                     <span>
-                      <b>Free growth audit.</b> We look at each step of your
+                      <b>Growth and AI audit.</b> We look at each step of your
                       pipeline, from your app or website through marketing, lead
                       generation and customer acquisition to reporting, to find where
                       results are leaking.

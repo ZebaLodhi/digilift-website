@@ -55,14 +55,14 @@ export default function Services() {
             <div className="body">
               <div className="n">Not sure where to start?</div>
               <h3>
-                Start with a free <i>growth audit.</i>
+                Start with a <i>growth audit.</i>
               </h3>
               <p>
                 Tell us where things break down and we will tell you which of these would
                 make the biggest difference.
               </p>
               <span className="btn btn-white">
-                Book a free growth audit <Arrow />
+                Book a growth audit <Arrow />
               </span>
             </div>
           </Link>
